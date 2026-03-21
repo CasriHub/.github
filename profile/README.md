@@ -46,4 +46,4 @@ If you are looking to collaborate, scale, or build — reach out.
 
 ## 📫 Contact
 
-casrihub@gmail.com
+contact@casrihub.com
